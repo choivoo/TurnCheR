@@ -1,0 +1,2562 @@
+[
+ {
+  "name": "world1_tileset",
+  "use": "월드1 타일셋 20종×4변형",
+  "size": "128x640",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/tilesets/world1_tileset.png"
+ },
+ {
+  "name": "adventurer_base",
+  "use": "기본 모험가 (나무 막대기)",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/adventurer_base.png"
+ },
+ {
+  "name": "warrior_stage1",
+  "use": "전사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/warrior_stage1.png"
+ },
+ {
+  "name": "warrior_stage4",
+  "use": "전사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/warrior_stage4.png"
+ },
+ {
+  "name": "swordsman_stage1",
+  "use": "검사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/swordsman_stage1.png"
+ },
+ {
+  "name": "swordsman_stage4",
+  "use": "검사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/swordsman_stage4.png"
+ },
+ {
+  "name": "mage_stage1",
+  "use": "마법사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/mage_stage1.png"
+ },
+ {
+  "name": "mage_stage4",
+  "use": "마법사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/mage_stage4.png"
+ },
+ {
+  "name": "archer_stage1",
+  "use": "궁수 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/archer_stage1.png"
+ },
+ {
+  "name": "archer_stage4",
+  "use": "궁수 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/archer_stage4.png"
+ },
+ {
+  "name": "thief_stage1",
+  "use": "도적 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/thief_stage1.png"
+ },
+ {
+  "name": "thief_stage4",
+  "use": "도적 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/thief_stage4.png"
+ },
+ {
+  "name": "necromancer_stage1",
+  "use": "네크로맨서 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/necromancer_stage1.png"
+ },
+ {
+  "name": "necromancer_stage4",
+  "use": "네크로맨서 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/necromancer_stage4.png"
+ },
+ {
+  "name": "lancer_stage1",
+  "use": "창술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/lancer_stage1.png"
+ },
+ {
+  "name": "lancer_stage4",
+  "use": "창술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/lancer_stage4.png"
+ },
+ {
+  "name": "fighter_stage1",
+  "use": "격투가 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/fighter_stage1.png"
+ },
+ {
+  "name": "fighter_stage4",
+  "use": "격투가 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/fighter_stage4.png"
+ },
+ {
+  "name": "priest_stage1",
+  "use": "사제 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/priest_stage1.png"
+ },
+ {
+  "name": "priest_stage4",
+  "use": "사제 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/priest_stage4.png"
+ },
+ {
+  "name": "shieldbearer_stage1",
+  "use": "방패병 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/shieldbearer_stage1.png"
+ },
+ {
+  "name": "shieldbearer_stage4",
+  "use": "방패병 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/shieldbearer_stage4.png"
+ },
+ {
+  "name": "hunter_stage1",
+  "use": "사냥꾼 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/hunter_stage1.png"
+ },
+ {
+  "name": "hunter_stage4",
+  "use": "사냥꾼 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/hunter_stage4.png"
+ },
+ {
+  "name": "axewarrior_stage1",
+  "use": "도끼전사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/axewarrior_stage1.png"
+ },
+ {
+  "name": "axewarrior_stage4",
+  "use": "도끼전사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/axewarrior_stage4.png"
+ },
+ {
+  "name": "knight_stage1",
+  "use": "기사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/knight_stage1.png"
+ },
+ {
+  "name": "knight_stage4",
+  "use": "기사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/knight_stage4.png"
+ },
+ {
+  "name": "swordsaint_stage1",
+  "use": "검성 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/swordsaint_stage1.png"
+ },
+ {
+  "name": "swordsaint_stage4",
+  "use": "검성 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/swordsaint_stage4.png"
+ },
+ {
+  "name": "archmage_stage1",
+  "use": "대마법사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/archmage_stage1.png"
+ },
+ {
+  "name": "archmage_stage4",
+  "use": "대마법사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/archmage_stage4.png"
+ },
+ {
+  "name": "marksman_stage1",
+  "use": "명궁 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/marksman_stage1.png"
+ },
+ {
+  "name": "marksman_stage4",
+  "use": "명궁 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/marksman_stage4.png"
+ },
+ {
+  "name": "assassin_stage1",
+  "use": "암살자 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/assassin_stage1.png"
+ },
+ {
+  "name": "assassin_stage4",
+  "use": "암살자 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/assassin_stage4.png"
+ },
+ {
+  "name": "wraithcaller_stage1",
+  "use": "망령술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/wraithcaller_stage1.png"
+ },
+ {
+  "name": "wraithcaller_stage4",
+  "use": "망령술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/wraithcaller_stage4.png"
+ },
+ {
+  "name": "dragonlancer_stage1",
+  "use": "용창기사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dragonlancer_stage1.png"
+ },
+ {
+  "name": "dragonlancer_stage4",
+  "use": "용창기사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dragonlancer_stage4.png"
+ },
+ {
+  "name": "martialartist_stage1",
+  "use": "무도가 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/martialartist_stage1.png"
+ },
+ {
+  "name": "martialartist_stage4",
+  "use": "무도가 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/martialartist_stage4.png"
+ },
+ {
+  "name": "highpriest_stage1",
+  "use": "대사제 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/highpriest_stage1.png"
+ },
+ {
+  "name": "highpriest_stage4",
+  "use": "대사제 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/highpriest_stage4.png"
+ },
+ {
+  "name": "paladin_stage1",
+  "use": "성기사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/paladin_stage1.png"
+ },
+ {
+  "name": "paladin_stage4",
+  "use": "성기사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/paladin_stage4.png"
+ },
+ {
+  "name": "beastmaster_stage1",
+  "use": "야수조련사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/beastmaster_stage1.png"
+ },
+ {
+  "name": "beastmaster_stage4",
+  "use": "야수조련사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/beastmaster_stage4.png"
+ },
+ {
+  "name": "berserker_stage1",
+  "use": "광전사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/berserker_stage1.png"
+ },
+ {
+  "name": "berserker_stage4",
+  "use": "광전사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/berserker_stage4.png"
+ },
+ {
+  "name": "magicknight_stage1",
+  "use": "마검사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/magicknight_stage1.png"
+ },
+ {
+  "name": "magicknight_stage4",
+  "use": "마검사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/magicknight_stage4.png"
+ },
+ {
+  "name": "novicest_stage1",
+  "use": "초초보자 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/novicest_stage1.png"
+ },
+ {
+  "name": "novicest_stage4",
+  "use": "초초보자 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/novicest_stage4.png"
+ },
+ {
+  "name": "dimsniper_stage1",
+  "use": "차원의 저격수 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dimsniper_stage1.png"
+ },
+ {
+  "name": "dimsniper_stage4",
+  "use": "차원의 저격수 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dimsniper_stage4.png"
+ },
+ {
+  "name": "chronomancer_stage1",
+  "use": "시간술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/chronomancer_stage1.png"
+ },
+ {
+  "name": "chronomancer_stage4",
+  "use": "시간술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/chronomancer_stage4.png"
+ },
+ {
+  "name": "shadowlord_stage1",
+  "use": "그림자 군주 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/shadowlord_stage1.png"
+ },
+ {
+  "name": "shadowlord_stage4",
+  "use": "그림자 군주 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/shadowlord_stage4.png"
+ },
+ {
+  "name": "elementalist_stage1",
+  "use": "정령술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/elementalist_stage1.png"
+ },
+ {
+  "name": "elementalist_stage4",
+  "use": "정령술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/elementalist_stage4.png"
+ },
+ {
+  "name": "dragonknight_stage1",
+  "use": "용기사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dragonknight_stage1.png"
+ },
+ {
+  "name": "dragonknight_stage4",
+  "use": "용기사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dragonknight_stage4.png"
+ },
+ {
+  "name": "runemaster_stage1",
+  "use": "룬마스터 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/runemaster_stage1.png"
+ },
+ {
+  "name": "runemaster_stage4",
+  "use": "룬마스터 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/runemaster_stage4.png"
+ },
+ {
+  "name": "bloodknight_stage1",
+  "use": "피의 기사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/bloodknight_stage1.png"
+ },
+ {
+  "name": "bloodknight_stage4",
+  "use": "피의 기사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/bloodknight_stage4.png"
+ },
+ {
+  "name": "gravitymancer_stage1",
+  "use": "중력술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/gravitymancer_stage1.png"
+ },
+ {
+  "name": "gravitymancer_stage4",
+  "use": "중력술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/gravitymancer_stage4.png"
+ },
+ {
+  "name": "puppeteer_stage1",
+  "use": "인형술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/puppeteer_stage1.png"
+ },
+ {
+  "name": "puppeteer_stage4",
+  "use": "인형술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/puppeteer_stage4.png"
+ },
+ {
+  "name": "starcaller_stage1",
+  "use": "별빛술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/starcaller_stage1.png"
+ },
+ {
+  "name": "starcaller_stage4",
+  "use": "별빛술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/starcaller_stage4.png"
+ },
+ {
+  "name": "abyssguard_stage1",
+  "use": "심연의 수호자 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/abyssguard_stage1.png"
+ },
+ {
+  "name": "abyssguard_stage4",
+  "use": "심연의 수호자 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/abyssguard_stage4.png"
+ },
+ {
+  "name": "illusionist_stage1",
+  "use": "환영술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/illusionist_stage1.png"
+ },
+ {
+  "name": "illusionist_stage4",
+  "use": "환영술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/illusionist_stage4.png"
+ },
+ {
+  "name": "soulblade_stage1",
+  "use": "영혼검사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/soulblade_stage1.png"
+ },
+ {
+  "name": "soulblade_stage4",
+  "use": "영혼검사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/soulblade_stage4.png"
+ },
+ {
+  "name": "dimlord_stage1",
+  "use": "차원 군주 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dimlord_stage1.png"
+ },
+ {
+  "name": "dimlord_stage4",
+  "use": "차원 군주 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/dimlord_stage4.png"
+ },
+ {
+  "name": "bard_stage1",
+  "use": "음유시인 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/bard_stage1.png"
+ },
+ {
+  "name": "bard_stage4",
+  "use": "음유시인 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/bard_stage4.png"
+ },
+ {
+  "name": "cook_stage1",
+  "use": "요리사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/cook_stage1.png"
+ },
+ {
+  "name": "cook_stage4",
+  "use": "요리사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/cook_stage4.png"
+ },
+ {
+  "name": "stylist_stage1",
+  "use": "미용사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/stylist_stage1.png"
+ },
+ {
+  "name": "stylist_stage4",
+  "use": "미용사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/stylist_stage4.png"
+ },
+ {
+  "name": "farmer_stage1",
+  "use": "농부 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/farmer_stage1.png"
+ },
+ {
+  "name": "farmer_stage4",
+  "use": "농부 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/farmer_stage4.png"
+ },
+ {
+  "name": "fisher_stage1",
+  "use": "어부 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/fisher_stage1.png"
+ },
+ {
+  "name": "fisher_stage4",
+  "use": "어부 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/fisher_stage4.png"
+ },
+ {
+  "name": "smith_stage1",
+  "use": "대장장이 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/smith_stage1.png"
+ },
+ {
+  "name": "smith_stage4",
+  "use": "대장장이 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/smith_stage4.png"
+ },
+ {
+  "name": "miner_stage1",
+  "use": "광부 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/miner_stage1.png"
+ },
+ {
+  "name": "miner_stage4",
+  "use": "광부 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/miner_stage4.png"
+ },
+ {
+  "name": "lumberjack_stage1",
+  "use": "나무꾼 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/lumberjack_stage1.png"
+ },
+ {
+  "name": "lumberjack_stage4",
+  "use": "나무꾼 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/lumberjack_stage4.png"
+ },
+ {
+  "name": "merchant_stage1",
+  "use": "상인 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/merchant_stage1.png"
+ },
+ {
+  "name": "merchant_stage4",
+  "use": "상인 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/merchant_stage4.png"
+ },
+ {
+  "name": "alchemist_stage1",
+  "use": "연금술사 1차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/alchemist_stage1.png"
+ },
+ {
+  "name": "alchemist_stage4",
+  "use": "연금술사 4차 외형",
+  "size": "96x192",
+  "frames": 3,
+  "fps": 8,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/characters/alchemist_stage4.png"
+ },
+ {
+  "name": "slime",
+  "use": "슬라임",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/slime.png"
+ },
+ {
+  "name": "zombie",
+  "use": "좀비",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/zombie.png"
+ },
+ {
+  "name": "cow",
+  "use": "소",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/cow.png"
+ },
+ {
+  "name": "pig",
+  "use": "돼지",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/pig.png"
+ },
+ {
+  "name": "sheep",
+  "use": "양",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/sheep.png"
+ },
+ {
+  "name": "piranha",
+  "use": "피라냐",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/piranha.png"
+ },
+ {
+  "name": "goblin",
+  "use": "고블린",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/goblin.png"
+ },
+ {
+  "name": "goblin_elite",
+  "use": "엘리트 고블린",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/goblin_elite.png"
+ },
+ {
+  "name": "golem",
+  "use": "골렘",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/golem.png"
+ },
+ {
+  "name": "golem_boss",
+  "use": "고대 골렘 (보스)",
+  "size": "128x64",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/bosses/golem_boss.png"
+ },
+ {
+  "name": "wood_stick",
+  "use": "나무 막대기",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/wood_stick.png"
+ },
+ {
+  "name": "sword_training",
+  "use": "훈련용검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_training.png"
+ },
+ {
+  "name": "sword_wood",
+  "use": "목검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_wood.png"
+ },
+ {
+  "name": "sword_plain",
+  "use": "평범한 장검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_plain.png"
+ },
+ {
+  "name": "sword_soldier",
+  "use": "병사용 롱소드",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_soldier.png"
+ },
+ {
+  "name": "sword_guard",
+  "use": "파수검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_guard.png"
+ },
+ {
+  "name": "sword_bartessen",
+  "use": "전쟁의 검 바르테센",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_bartessen.png"
+ },
+ {
+  "name": "sword_valkion",
+  "use": "승리의 검 발키온",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_valkion.png"
+ },
+ {
+  "name": "sword_primerion_fake",
+  "use": "프리머리온 소드(가품)",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_primerion_fake.png"
+ },
+ {
+  "name": "sword_primerion",
+  "use": "프리머리온 소드",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/sword_primerion.png"
+ },
+ {
+  "name": "bow_training",
+  "use": "훈련용활",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/bow_training.png"
+ },
+ {
+  "name": "bow_arkwood",
+  "use": "아크나무 활",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/bow_arkwood.png"
+ },
+ {
+  "name": "bow_hunt_xbow",
+  "use": "사냥용 석궁",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/bow_hunt_xbow.png"
+ },
+ {
+  "name": "bow_sharp",
+  "use": "궁수의 예리한 활",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/bow_sharp.png"
+ },
+ {
+  "name": "bow_elf",
+  "use": "엘프의 견고한 활",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/bow_elf.png"
+ },
+ {
+  "name": "spear_training",
+  "use": "훈련용 창",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/spear_training.png"
+ },
+ {
+  "name": "spear_skilled",
+  "use": "숙련자의 창",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/spear_skilled.png"
+ },
+ {
+  "name": "spear_iron",
+  "use": "예리한 철창",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/spear_iron.png"
+ },
+ {
+  "name": "spear_soldier",
+  "use": "병사의 전투용 창",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/spear_soldier.png"
+ },
+ {
+  "name": "spear_double",
+  "use": "더블 스피어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/spear_double.png"
+ },
+ {
+  "name": "axe_wood",
+  "use": "목공용 도끼",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/axe_wood.png"
+ },
+ {
+  "name": "axe_iron",
+  "use": "나무꾼의 철도끼",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/axe_iron.png"
+ },
+ {
+  "name": "axe_bedos",
+  "use": "베도스의 전투도끼",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/axe_bedos.png"
+ },
+ {
+  "name": "axe_royal",
+  "use": "로얄 아레나 엑스",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/axe_royal.png"
+ },
+ {
+  "name": "dagger_basic",
+  "use": "기초사냥용 단검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/dagger_basic.png"
+ },
+ {
+  "name": "dagger_adv",
+  "use": "상급사냥용 단검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/dagger_adv.png"
+ },
+ {
+  "name": "dagger_goblin",
+  "use": "고블린 사냥용 단검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/dagger_goblin.png"
+ },
+ {
+  "name": "dagger_assassin",
+  "use": "암살용 단검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/dagger_assassin.png"
+ },
+ {
+  "name": "dagger_bone",
+  "use": "암살자의 뼈단검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/dagger_bone.png"
+ },
+ {
+  "name": "gs_rubble",
+  "use": "돌무더기 대검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/gs_rubble.png"
+ },
+ {
+  "name": "gs_iron",
+  "use": "철대검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/gs_iron.png"
+ },
+ {
+  "name": "gs_ruby",
+  "use": "루비대검",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/gs_ruby.png"
+ },
+ {
+  "name": "gs_battle",
+  "use": "베틀 그레이트소드",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/gs_battle.png"
+ },
+ {
+  "name": "staff_novice",
+  "use": "초급마법사용 스태프",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/staff_novice.png"
+ },
+ {
+  "name": "staff_great",
+  "use": "그레이트 스태프",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/staff_great.png"
+ },
+ {
+  "name": "staff_purple",
+  "use": "블레드 퍼플스톤 스태프",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/staff_purple.png"
+ },
+ {
+  "name": "staff_amethyst",
+  "use": "세레스 마을의 명물 자수정 스태프",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/staff_amethyst.png"
+ },
+ {
+  "name": "staff_princess",
+  "use": "왕녀의 오렌지스톤 스태프",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/weapons/staff_princess.png"
+ },
+ {
+  "name": "shield_novice",
+  "use": "초급전사의 방패",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/shield_novice.png"
+ },
+ {
+  "name": "shield_tri",
+  "use": "평범한 삼각방패",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/shield_tri.png"
+ },
+ {
+  "name": "shield_knight",
+  "use": "기사단의 사각 방패",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/shield_knight.png"
+ },
+ {
+  "name": "shield_royal",
+  "use": "로얄 방패",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/shield_royal.png"
+ },
+ {
+  "name": "shield_guardian",
+  "use": "가디언의 고귀한 방패",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/shield_guardian.png"
+ },
+ {
+  "name": "armor_leather",
+  "use": "허름한 가죽갑옷",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_leather.png"
+ },
+ {
+  "name": "armor_warrior",
+  "use": "전사의 갑옷",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_warrior.png"
+ },
+ {
+  "name": "armor_knight",
+  "use": "기사의 철갑옷",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_knight.png"
+ },
+ {
+  "name": "armor_barsetion",
+  "use": "전투의 갑옷 바르세티온",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_barsetion.png"
+ },
+ {
+  "name": "armor_royal",
+  "use": "로얄기사 갑옷",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_royal.png"
+ },
+ {
+  "name": "armor_steel",
+  "use": "강철갑옷",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_steel.png"
+ },
+ {
+  "name": "armor_magma",
+  "use": "마그마 스톤엣지 갑옷",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_magma.png"
+ },
+ {
+  "name": "armor_bastion",
+  "use": "바스티온 갑옷",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/armor/armor_bastion.png"
+ },
+ {
+  "name": "slime_jelly",
+  "use": "슬라임 젤리",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/slime_jelly.png"
+ },
+ {
+  "name": "rotten_flesh",
+  "use": "썩은 살점",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/rotten_flesh.png"
+ },
+ {
+  "name": "meat",
+  "use": "고기",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/meat.png"
+ },
+ {
+  "name": "leather",
+  "use": "가죽",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/leather.png"
+ },
+ {
+  "name": "wool",
+  "use": "양털",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/wool.png"
+ },
+ {
+  "name": "goblin_ear",
+  "use": "고블린 귀",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/goblin_ear.png"
+ },
+ {
+  "name": "iron_ore",
+  "use": "철광석",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/iron_ore.png"
+ },
+ {
+  "name": "copper_ore",
+  "use": "구리광석",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/copper_ore.png"
+ },
+ {
+  "name": "ruby",
+  "use": "루비",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/ruby.png"
+ },
+ {
+  "name": "amethyst",
+  "use": "자수정",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/amethyst.png"
+ },
+ {
+  "name": "golem_core",
+  "use": "골렘의 심장",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/golem_core.png"
+ },
+ {
+  "name": "wood",
+  "use": "목재",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/wood.png"
+ },
+ {
+  "name": "berry",
+  "use": "베리",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/berry.png"
+ },
+ {
+  "name": "mushroom",
+  "use": "버섯",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/mushroom.png"
+ },
+ {
+  "name": "herb",
+  "use": "약초",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/herb.png"
+ },
+ {
+  "name": "piranha_fang",
+  "use": "피라냐 이빨",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/piranha_fang.png"
+ },
+ {
+  "name": "potion_s",
+  "use": "빨간 물약",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/potion_s.png"
+ },
+ {
+  "name": "potion_m",
+  "use": "주황 물약",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/potion_m.png"
+ },
+ {
+  "name": "ether_s",
+  "use": "파란 물약",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/ether_s.png"
+ },
+ {
+  "name": "rod_novice",
+  "use": "초보 낚싯대",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/rod_novice.png"
+ },
+ {
+  "name": "rod_skilled",
+  "use": "숙련 낚싯대",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/rod_skilled.png"
+ },
+ {
+  "name": "rod_iron",
+  "use": "철제 낚싯대",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/rod_iron.png"
+ },
+ {
+  "name": "rod_royal",
+  "use": "왕실 낚싯대",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/rod_royal.png"
+ },
+ {
+  "name": "rod_legend",
+  "use": "전설 낚싯대",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/rod_legend.png"
+ },
+ {
+  "name": "seed_wheat",
+  "use": "밀 씨앗",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/seed_wheat.png"
+ },
+ {
+  "name": "crop_wheat",
+  "use": "밀",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/crop_wheat.png"
+ },
+ {
+  "name": "seed_potato",
+  "use": "감자 씨앗",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/seed_potato.png"
+ },
+ {
+  "name": "crop_potato",
+  "use": "감자",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/crop_potato.png"
+ },
+ {
+  "name": "seed_carrot",
+  "use": "당근 씨앗",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/seed_carrot.png"
+ },
+ {
+  "name": "crop_carrot",
+  "use": "당근",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/crop_carrot.png"
+ },
+ {
+  "name": "seed_onion",
+  "use": "양파 씨앗",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/seed_onion.png"
+ },
+ {
+  "name": "crop_onion",
+  "use": "양파",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/crop_onion.png"
+ },
+ {
+  "name": "seed_berrybush",
+  "use": "베리 씨앗",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/seed_berrybush.png"
+ },
+ {
+  "name": "fish_mackerel",
+  "use": "간고등어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_mackerel.png"
+ },
+ {
+  "name": "fish_seaweed",
+  "use": "미역",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_seaweed.png"
+ },
+ {
+  "name": "fish_cod",
+  "use": "대구",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_cod.png"
+ },
+ {
+  "name": "fish_octopus",
+  "use": "문어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_octopus.png"
+ },
+ {
+  "name": "fish_salmon",
+  "use": "연어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_salmon.png"
+ },
+ {
+  "name": "fish_shark",
+  "use": "상어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_shark.png"
+ },
+ {
+  "name": "fish_eel",
+  "use": "장어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_eel.png"
+ },
+ {
+  "name": "fish_goldcarp",
+  "use": "황금잉어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_goldcarp.png"
+ },
+ {
+  "name": "fish_abyss",
+  "use": "심해아귀",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_abyss.png"
+ },
+ {
+  "name": "fish_dimension",
+  "use": "차원의 물고기",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/fish_dimension.png"
+ },
+ {
+  "name": "food_mackerel",
+  "use": "구운 고등어",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_mackerel.png"
+ },
+ {
+  "name": "food_meat",
+  "use": "구운 고기",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_meat.png"
+ },
+ {
+  "name": "food_berrypie",
+  "use": "베리 파이",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_berrypie.png"
+ },
+ {
+  "name": "food_stew",
+  "use": "감자 스튜",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_stew.png"
+ },
+ {
+  "name": "food_seafood",
+  "use": "해산물 스튜",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_seafood.png"
+ },
+ {
+  "name": "food_skewer",
+  "use": "고기 꼬치",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_skewer.png"
+ },
+ {
+  "name": "food_salmon",
+  "use": "연어구이",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_salmon.png"
+ },
+ {
+  "name": "food_royal",
+  "use": "왕실 만찬",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_royal.png"
+ },
+ {
+  "name": "food_legend",
+  "use": "전설의 생선 요리",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/food_legend.png"
+ },
+ {
+  "name": "slash",
+  "use": "전투 이펙트 slash",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/slash.png"
+ },
+ {
+  "name": "heavy",
+  "use": "전투 이펙트 heavy",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/heavy.png"
+ },
+ {
+  "name": "fire",
+  "use": "전투 이펙트 fire",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/fire.png"
+ },
+ {
+  "name": "ice",
+  "use": "전투 이펙트 ice",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/ice.png"
+ },
+ {
+  "name": "bolt",
+  "use": "전투 이펙트 bolt",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/bolt.png"
+ },
+ {
+  "name": "poison",
+  "use": "전투 이펙트 poison",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/poison.png"
+ },
+ {
+  "name": "heal",
+  "use": "전투 이펙트 heal",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/heal.png"
+ },
+ {
+  "name": "shield",
+  "use": "전투 이펙트 shield",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/shield.png"
+ },
+ {
+  "name": "summon",
+  "use": "전투 이펙트 summon",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/summon.png"
+ },
+ {
+  "name": "shadow",
+  "use": "전투 이펙트 shadow",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/shadow.png"
+ },
+ {
+  "name": "rift",
+  "use": "전투 이펙트 rift",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/rift.png"
+ },
+ {
+  "name": "gravity",
+  "use": "전투 이펙트 gravity",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/gravity.png"
+ },
+ {
+  "name": "star",
+  "use": "전투 이펙트 star",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/star.png"
+ },
+ {
+  "name": "soul",
+  "use": "전투 이펙트 soul",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/soul.png"
+ },
+ {
+  "name": "rune",
+  "use": "전투 이펙트 rune",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/rune.png"
+ },
+ {
+  "name": "shock",
+  "use": "전투 이펙트 shock",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/shock.png"
+ },
+ {
+  "name": "awaken",
+  "use": "전투 이펙트 awaken",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/awaken.png"
+ },
+ {
+  "name": "crit",
+  "use": "전투 이펙트 crit",
+  "size": "128x32",
+  "frames": 4,
+  "fps": 14,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/vfx/crit.png"
+ },
+ {
+  "name": "portrait_chief",
+  "use": "마을이장 오르벤 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_chief.png"
+ },
+ {
+  "name": "portrait_smith_sword",
+  "use": "검 상인 브란 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_smith_sword.png"
+ },
+ {
+  "name": "portrait_smith_bow",
+  "use": "활 상인 리엔 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_smith_bow.png"
+ },
+ {
+  "name": "portrait_smith_spear",
+  "use": "창 상인 토르크 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_smith_spear.png"
+ },
+ {
+  "name": "portrait_armor",
+  "use": "방어구 상인 헬가 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_armor.png"
+ },
+ {
+  "name": "portrait_shield",
+  "use": "방패 상인 갈린 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_shield.png"
+ },
+ {
+  "name": "portrait_general",
+  "use": "잡화상 미나 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_general.png"
+ },
+ {
+  "name": "portrait_cook",
+  "use": "요리사 포포 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_cook.png"
+ },
+ {
+  "name": "portrait_blacksmith",
+  "use": "대장장이 두린 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_blacksmith.png"
+ },
+ {
+  "name": "portrait_blacksmith2",
+  "use": "견습 대장장이 루카 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_blacksmith2.png"
+ },
+ {
+  "name": "portrait_magicshop",
+  "use": "마법상 셀린 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_magicshop.png"
+ },
+ {
+  "name": "portrait_greatsword",
+  "use": "대검 상인 바르크 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_greatsword.png"
+ },
+ {
+  "name": "portrait_guild",
+  "use": "모험가 길드 마스터 레아 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_guild.png"
+ },
+ {
+  "name": "portrait_inn",
+  "use": "여관 주인 할로 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_inn.png"
+ },
+ {
+  "name": "portrait_trainer",
+  "use": "직업 훈련관 카이렌 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_trainer.png"
+ },
+ {
+  "name": "portrait_market",
+  "use": "거래소 관리인 페트라 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_market.png"
+ },
+ {
+  "name": "portrait_stylist",
+  "use": "미용사 아이라 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_stylist.png"
+ },
+ {
+  "name": "portrait_farmer",
+  "use": "농부 그레고 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_farmer.png"
+ },
+ {
+  "name": "portrait_harbor",
+  "use": "항구 관리인 마르코 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_harbor.png"
+ },
+ {
+  "name": "portrait_fisher",
+  "use": "낚시꾼 노인 하몬 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_fisher.png"
+ },
+ {
+  "name": "portrait_hidden_novice",
+  "use": "수상한 연구자 ??? 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_hidden_novice.png"
+ },
+ {
+  "name": "icon-192",
+  "use": "PWA 아이콘",
+  "size": "192x192",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons-app/icon-192.png"
+ },
+ {
+  "name": "icon-512",
+  "use": "PWA 아이콘",
+  "size": "512x512",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons-app/icon-512.png"
+ }
+]
