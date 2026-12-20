@@ -536,4 +536,5 @@ function settingsPanel(ingame = false) {
 // PWA
 if ('serviceWorker' in navigator && import.meta.env.PROD) navigator.serviceWorker.register('/sw.js');
 (window as any).__tcr = { get state() { return state; }, act };
-titleScreen();
+// 재접속: 초대/방 코드가 URL에 있고 기존 계정이 있으면 타이틀을 건너뛰고 바로 복귀
+(async () => { titleScreen(); if (new URLSearchParams(location.search).get('room') && localStorage.getItem('tcr.identity')) { const r = await api.me(); if (r.ok) { character = r.character; lobbyScreen(); } } })();

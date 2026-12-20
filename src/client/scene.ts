@@ -147,6 +147,7 @@ export class WorldScene extends Phaser.Scene {
         if (adj) this.overlay.lineStyle(2, 0xff4040, 1).strokeRect(m.x * TS, m.y * TS, TS * size, TS * size);
       }
     }
+    const cam = this.cameras.main; cam.setFollowOffset(0, s.activeBattle ? -(this.scale.height * 0.2) / cam.zoom : 0);
     if (s.activeBattle) {
       const b = s.activeBattle; const m = s.monsters.find((x) => x.uid === b.monsterUid);
       for (const id of Object.keys(b.combatants)) { const p = s.players[id]; if (p) this.overlay.lineStyle(2, 0xff3030, 0.9).strokeRect(p.x * TS + 1, p.y * TS + 1, TS - 2, TS - 2); }
