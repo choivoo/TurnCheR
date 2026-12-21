@@ -1,0 +1,236 @@
+{
+ "slash": {
+  "id": "melee/sword-slash",
+  "frameW": 128,
+  "frameH": 102,
+  "frames": 12,
+  "fps": 15,
+  "anchor": [
+   102,
+   75
+  ],
+  "scale": 0.86,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "heavy": {
+  "id": "melee/heavy-cleave",
+  "frameW": 153,
+  "frameH": 99,
+  "frames": 12,
+  "fps": 6,
+  "anchor": [
+   115,
+   64
+  ],
+  "scale": 0.72,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "fire": {
+  "id": "fire/flame-pillar",
+  "frameW": 164,
+  "frameH": 237,
+  "frames": 12,
+  "fps": 2,
+  "anchor": [
+   82,
+   214
+  ],
+  "scale": 0.46,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "ice": {
+  "id": "ice/ice-shatter",
+  "frameW": 181,
+  "frameH": 107,
+  "frames": 11,
+  "fps": 4,
+  "anchor": [
+   52,
+   86
+  ],
+  "scale": 0.61,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "bolt": {
+  "id": "lightning/lightning-strike",
+  "frameW": 223,
+  "frameH": 262,
+  "frames": 12,
+  "fps": 4,
+  "anchor": [
+   111,
+   227
+  ],
+  "scale": 0.42,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "poison": {
+  "id": "nature/poison-cloud",
+  "frameW": 218,
+  "frameH": 84,
+  "frames": 12,
+  "fps": 3,
+  "anchor": [
+   113,
+   71
+  ],
+  "scale": 0.5,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "heal": {
+  "id": "holy/heal",
+  "frameW": 54,
+  "frameH": 84,
+  "frames": 12,
+  "fps": 6,
+  "anchor": [
+   27,
+   73
+  ],
+  "scale": 1,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "shield": {
+  "id": "holy/divine-shield",
+  "frameW": 70,
+  "frameH": 75,
+  "frames": 12,
+  "fps": 5,
+  "anchor": [
+   35,
+   62
+  ],
+  "scale": 1,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "summon": {
+  "id": "spawn/summon-rise",
+  "frameW": 158,
+  "frameH": 106,
+  "frames": 12,
+  "fps": 2,
+  "anchor": [
+   86,
+   84
+  ],
+  "scale": 0.7,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "shadow": {
+  "id": "shadow/shadow-flames",
+  "frameW": 94,
+  "frameH": 100,
+  "frames": 12,
+  "fps": 5,
+  "anchor": [
+   47,
+   90
+  ],
+  "scale": 1,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "rift": {
+  "id": "arcane/portal",
+  "frameW": 150,
+  "frameH": 114,
+  "frames": 12,
+  "fps": 5,
+  "anchor": [
+   75,
+   105
+  ],
+  "scale": 0.73,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "gravity": {
+  "id": "shadow/black-hole",
+  "frameW": 165,
+  "frameH": 130,
+  "frames": 12,
+  "fps": 3,
+  "anchor": [
+   79,
+   123
+  ],
+  "scale": 0.67,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "star": {
+  "id": "arcane/star-fall",
+  "frameW": 164,
+  "frameH": 157,
+  "frames": 11,
+  "fps": 4,
+  "anchor": [
+   92,
+   136
+  ],
+  "scale": 0.67,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "soul": {
+  "id": "shadow/soul-drain",
+  "frameW": 193,
+  "frameH": 84,
+  "frames": 12,
+  "fps": 4,
+  "anchor": [
+   37,
+   94
+  ],
+  "scale": 0.57,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "rune": {
+  "id": "arcane/rune-circle",
+  "frameW": 118,
+  "frameH": 96,
+  "frames": 12,
+  "fps": 3,
+  "anchor": [
+   59,
+   76
+  ],
+  "scale": 0.93,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "shock": {
+  "id": "impacts/ground-slam",
+  "frameW": 238,
+  "frameH": 169,
+  "frames": 11,
+  "fps": 3,
+  "anchor": [
+   119,
+   126
+  ],
+  "scale": 0.46,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "awaken": {
+  "id": "holy/sunburst",
+  "frameW": 110,
+  "frameH": 110,
+  "frames": 12,
+  "fps": 3,
+  "anchor": [
+   55,
+   55
+  ],
+  "scale": 1,
+  "license": "MIT (patch-gg/pixelfx)"
+ },
+ "crit": {
+  "id": "impacts/crit-hit",
+  "frameW": 171,
+  "frameH": 131,
+  "frames": 10,
+  "fps": 10,
+  "anchor": [
+   77,
+   102
+  ],
+  "scale": 0.64,
+  "license": "MIT (patch-gg/pixelfx)"
+ }
+}

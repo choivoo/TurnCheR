@@ -19,6 +19,9 @@ const lookKey = (l: CharLook) => `ch_${l.skin}_${l.hair}_${l.hairColor}_${l.outf
 
 export interface SceneHooks { onTileClick(x: number, y: number): void; myId(): string }
 
+export interface PfxMeta { frameW: number; frameH: number; frames: number; fps: number; anchor: [number, number]; scale: number }
+let PFX: Record<string, PfxMeta> = {};
+
 export class WorldScene extends Phaser.Scene {
   state: RoomState | null = null;
   hooks!: SceneHooks;
@@ -32,6 +35,15 @@ export class WorldScene extends Phaser.Scene {
   particles: Phaser.GameObjects.Rectangle[] = [];
 
   constructor() { super('world'); }
+
+  preload() {
+    // pixelfx(MIT) 기반 고품질 전투 이펙트 — 실패 시 절차적 VFX로 대체
+    this.load.json('pfx_index', '/game-assets/pixelfx/index.json');
+    this.load.on('filecomplete-json-pfx_index', (_k: string, _t: string, data: Record<string, PfxMeta>) => {
+      if (settings.quality === 'low') return;
+      PFX = data; for (const [k, m] of Object.entries(data)) this.load.spritesheet(`pfx_${k}`, `/game-assets/pixelfx/${k}.png`, { frameWidth: m.frameW, frameHeight: m.frameH });
+    });
+  }
 
   create() {
     // 월드 베이스 텍스처
@@ -159,7 +171,13 @@ export class WorldScene extends Phaser.Scene {
   /** 서버 결과에 맞춘 시각 효과만 재생 (논리 좌표 변화 없음) */
   vfx(kind: string, tx: number, ty: number, text?: string, color = '#ffffff', size = 1) {
     const x = tx * TS + 16 * size, y = ty * TS + 16 * size;
-    if (settings.quality !== 'low' || kind === 'crit') {
+    const pm = PFX[kind];
+    if (pm && this.textures.exists(`pfx_${kind}`)) {
+      const sc = pm.scale * (size > 1 ? 1.4 : 1);
+      const sp = this.add.sprite(x, y, `pfx_${kind}`, 0).setOrigin(pm.anchor[0] / pm.frameW, pm.anchor[1] / pm.frameH).setScale(sc).setDepth(400);
+      const key = `pfxa_${kind}`; if (!this.anims.exists(key)) this.anims.create({ key, frames: this.anims.generateFrameNumbers(`pfx_${kind}`, { start: 0, end: pm.frames - 1 }), frameRate: Math.max(10, pm.fps) });
+      sp.play(key); sp.once('animationcomplete', () => sp.destroy());
+    } else if (settings.quality !== 'low' || kind === 'crit') {
       const im = this.add.image(x, y, `vfx_${kind}_0`).setDepth(400).setScale(size * 1.3);
       let f = 0; this.time.addEvent({ delay: 70, repeat: 3, callback: () => { f++; if (f < 4) im.setTexture(`vfx_${kind}_${f}`); else im.destroy(); } });
     }
