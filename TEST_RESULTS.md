@@ -25,3 +25,7 @@ reconnect restored: true
 
 ## 미실행
 6명 실제 브라우저 동시 플레이(서버 API로 10인 시작만 검증), FPS 측정, 실제 Android/iOS 기기(에뮬레이션 뷰포트만).
+
+## 배포본 검증 — `BASE=https://turn-chess-rpg.netlify.app node tests/e2e/multiplayer.mjs` (2026-12-21)
+2개 독립 브라우저, 공개 URL: 혼자 시작 불가 ✅ · 전투 중 B 이동 서버 거부 ✅ · 슬라임 6→2→0 ✅ · 튜토리얼 보상(30G/젤리/EXP10) ✅ · 위치 고정 ✅ · 종료 후 다음 순서(B) ✅ · 새로고침 재접속 복구 ✅
+스크린샷: `docs/screenshots/deployed/`
