@@ -1,5 +1,8 @@
 // 월드 1 "시작의 대륙" 공유 격자 맵. 서버와 클라이언트가 같은 결정론적 생성 함수를 사용한다.
-export const W = 64;
+export const W = 96;
+/** 월드 2 시작 x (해협 64~65, 그 동쪽 세레스 왕국) */
+export const W2_X = 64;
+export const worldOf = (x: number) => (x >= W2_X ? 2 : 1);
 export const H = 44;
 
 export const enum T {
@@ -23,11 +26,16 @@ export const REGIONS: Region[] = [
   { name: '해안가', x0: 16, y0: 33, x1: 62, y1: 36 },
   { name: '바다', x0: 16, y0: 37, x1: 62, y1: 43 },
   { name: '항구', x0: 28, y0: 33, x1: 33, y1: 41 },
+  { name: '세레스 항구', x0: 66, y0: 33, x1: 74, y1: 42 },
+  { name: '세레스 왕도', x0: 66, y0: 21, x1: 80, y1: 32 },
+  { name: '수정 평원', x0: 66, y0: 1, x1: 94, y1: 20 },
+  { name: '수정 동굴', x0: 81, y0: 21, x1: 94, y1: 42 },
+  { name: '세레스 해안', x0: 66, y0: 33, x1: 80, y1: 42 },
 ];
 
 export function regionAt(x: number, y: number): string {
   // 항구 우선
-  const order = [8, 0, 1, 2, 3, 4, 5, 6, 7];
+  const order = [8, 9, 10, 11, 12, 13, 0, 1, 2, 3, 4, 5, 6, 7];
   for (const i of order) { const r = REGIONS[i]; if (x >= r.x0 && x <= r.x1 && y >= r.y0 && y <= r.y1) return r.name; }
   return '시작의 대륙';
 }
@@ -38,7 +46,7 @@ function build(): number[] {
   const rect = (x0: number, y0: number, x1: number, y1: number, t: number) => { for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) set(x, y, t); };
   // 외곽 나무
   for (let x = 0; x < W; x++) { set(x, 0, T.TREE); set(x, H - 1, T.WATER); }
-  for (let y = 0; y < H; y++) { set(0, y, T.TREE); set(W - 1, y, T.TREE); }
+  for (let y = 0; y < H; y++) { set(0, y, T.TREE); set(63, y, T.TREE); set(W - 1, y, T.TREE); }
   // 꽃 / 장식 (초원)
   for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) if (hash(x, y) < 0.07) set(x, y, T.FLOWER);
   // 바다 & 해안
@@ -82,8 +90,33 @@ function build(): number[] {
   rect(58, 2, 61, 4, T.GRASS); set(58, 2, T.RUIN); set(61, 2, T.RUIN); set(58, 4, T.RUIN); set(61, 4, T.RUIN);
   // 시작의 초원 출발지 정리
   rect(4, 30, 10, 36, T.GRASS); rect(5, 33, 9, 33, T.PATH);
+  buildSeres(set, rect);
   return m;
 }
+
+type SetFn = (x: number, y: number, t: number) => void;
+type RectFn = (x0: number, y0: number, x1: number, y1: number, t: number) => void;
+/** 월드 2: 세레스 왕국 — 해협으로 대륙과 분리, 항로로만 이동 */
+function buildSeres(set: SetFn, rect: RectFn) {
+  rect(64, 0, 65, H - 1, T.WATER);
+  rect(66, 1, 94, 42, T.GRASS);
+  for (let y = 1; y <= 42; y++) for (let x = 66; x <= 94; x++) if (hash(x * 13, y * 3) < 0.06) set(x, y, T.FLOWER);
+  for (let y = 1; y <= 19; y++) for (let x = 66; x <= 94; x++) { const h = hash(x * 7, y * 17); if (h < 0.05) set(x, y, T.ORE); else if (h < 0.13) set(x, y, T.TREE); }
+  for (let x = 66; x <= 94; x++) set(x, 10, T.PATH);
+  for (let y = 1; y <= 21; y++) set(73, y, T.PATH);
+  set(88, 3, T.RUIN); set(92, 3, T.RUIN); set(88, 6, T.RUIN); set(92, 6, T.RUIN);
+  rect(66, 37, 94, 42, T.WATER); rect(66, 33, 80, 36, T.SAND); rect(68, 34, 70, 40, T.DOCK);
+  rect(66, 21, 80, 32, T.GRASS); rect(66, 26, 80, 27, T.STONE); rect(73, 21, 74, 33, T.STONE);
+  for (const [bx, by] of SERES_BUILDINGS) { rect(bx, by, bx + 3, by + 1, T.ROOF); rect(bx, by + 2, bx + 3, by + 2, T.WALL); set(bx + 1, by + 2, T.DOOR); }
+  rect(81, 21, 94, 42, T.CAVEWALL); rect(82, 22, 93, 41, T.CAVE);
+  for (let y = 22; y <= 41; y++) for (let x = 82; x <= 93; x++) { const h = hash(x * 19, y * 5); if (h < 0.07) set(x, y, T.ROCK); else if (h < 0.13) set(x, y, T.ORE); }
+  for (let x = 80; x <= 92; x++) set(x, 26, T.CAVE);
+  for (let y = 22; y <= 41; y++) set(87, y, T.CAVE);
+  rect(88, 34, 93, 40, T.CAVE); rect(88, 33, 93, 33, T.CAVEWALL); set(90, 33, T.CAVE);
+}
+export const SERES_BUILDINGS: [number, number][] = [[67, 22], [76, 22], [67, 28], [76, 28]];
+export const SERES_DOCK = { x: 69, y: 33 };
+export const HOME_DOCK = { x: 31, y: 33 };
 
 export const BUILDINGS: [number, number][] = [
   [18, 13], [23, 13], [29, 13], [33, 13], // 이장, 무기(검/활/창), 방어구, 잡화
@@ -117,12 +150,22 @@ export const NPCS: NPC[] = [
   n('farmer', '농부 그레고', 27, 10, 'farm', '#80a040', ['씨앗을 심으면 서버 시간 기준으로 자라지. 접속하지 않아도 말이야.']),
   n('harbor', '항구 관리인 마르코', 32, 35, 'harbor', '#4070a0', ['세레스 왕국행 배는 레벨 10, 골렘 보스 처치, 200G가 필요하오.']),
   n('fisher', '낚시꾼 노인 하몬', 28, 35, 'fisher', '#6080a0', ['물가 옆에서 낚시를 해보게. 가위바위보로 물고기와 겨루는 거야.']),
+  n('seres_harbor', '세레스 항만장 이솔데', 71, 34, 'harbor', '#3a7ab0', ['시작의 대륙으로 돌아가는 배도 여기서 탈 수 있어요.']),
+  n('seres_inn', '세레스 여관 주인 베로나', 77, 25, 'inn', '#d08a70', ['수정 동굴에서 다쳤다면 쉬어가요 (10G).']),
+  n('seres_shop', '왕실 상인 아드리안', 68, 25, 'shop', '#c0a050', ['왕실 보급품입니다.'], 'general'),
+  n('seres_smith', '왕실 대장장이 오스윈', 77, 32, 'shop', '#a06040', ['세레스 강철은 단단하지.'], 'sword'),
+  n('seres_knight', '왕국 기사 세실리아', 74, 20, 'chief', '#7080c0', ['북쪽 수정 평원엔 수정 슬라임과 늑대가, 동쪽 동굴엔 수정 골렘이 있어요.', '동굴 최심부의 "수정의 수호자"를 쓰러뜨리면 마그마 황무지 항로가 열립니다.']),
   n('hidden_novice', '수상한 연구자 ???', 60, 3, 'trainer', '#808080', ['자네... 초보자를 넘어선 "초초보자"의 길에 관심 있나? 슬라임 30마리를 처치하면 알려주지.']),
 ];
 export const NPC_TILES = new Set(NPCS.map((p) => p.y * W + p.x));
 
 export interface Spawn { type: string; x: number; y: number }
 export const SPAWNS: Spawn[] = [
+  // 월드 2 — 수정 평원
+  { type: 'crystal_slime', x: 70, y: 5 }, { type: 'crystal_slime', x: 80, y: 13 }, { type: 'wolf', x: 77, y: 7 }, { type: 'wolf', x: 86, y: 15 }, { type: 'bandit', x: 90, y: 9 }, { type: 'crystal_slime', x: 68, y: 16 }, { type: 'wolf', x: 83, y: 3 },
+  // 월드 2 — 수정 동굴
+  { type: 'crystal_golem', x: 84, y: 24 }, { type: 'bandit', x: 90, y: 26 }, { type: 'crystal_golem', x: 85, y: 31 }, { type: 'crystal_golem', x: 91, y: 29 },
+  { type: 'crystal_guardian', x: 90, y: 37 },
   // 시작의 초원 (튜토리얼)
   { type: 'slime', x: 9, y: 31 }, { type: 'slime', x: 4, y: 37 }, { type: 'slime', x: 12, y: 35 }, { type: 'slime', x: 11, y: 29 },
   // 푸른 초원
@@ -150,7 +193,7 @@ export function farmPlotAt(x: number, y: number): number { if (x >= 20 && x <= 3
 export const WORLDS = [
   { id: 1, name: '시작의 대륙', levels: '1~10', boss: '고대 골렘', req: { level: 1, boss: null as string | null, gold: 0 } },
   { id: 2, name: '세레스 왕국', levels: '11~20', boss: '수정의 수호자', req: { level: 10, boss: 'golem_boss', gold: 200 } },
-  { id: 3, name: '마그마 황무지', levels: '21~30', boss: '마그마 드래곤', req: { level: 20, boss: 'golem_boss', gold: 600 } },
+  { id: 3, name: '마그마 황무지', levels: '21~30', boss: '마그마 드래곤', req: { level: 20, boss: 'crystal_guardian', gold: 600 } },
   { id: 4, name: '바스티온 제국', levels: '31~40', boss: '타락한 바스티온 기사단장', req: { level: 30, boss: 'golem_boss', gold: 1500 } },
   { id: 5, name: '차원의 균열', levels: '41~50', boss: '차원 군주 프리머리온', req: { level: 40, boss: 'golem_boss', gold: 3000 } },
 ];

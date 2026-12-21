@@ -457,7 +457,7 @@ function openPanel(name: string, arg = '') {
       break;
     }
     case 'map': {
-      modal('월드맵 (M)', `<canvas id="bigMap" width="${W * 6}" height="${H * 6}"></canvas><h3>월드</h3>${WORLDS.map((w) => `<div class="row ${w.id <= c.worldUnlocked ? '' : 'dim'}">${w.id <= c.worldUnlocked ? '🔓' : '🔒'} 월드 ${w.id}: <b>${w.name}</b> (Lv ${w.levels}) · 보스: ${w.boss}${w.id > 1 ? ` · 조건: Lv${w.req.level}, ${w.req.gold}G` : ''}${w.id > 1 ? ' · <i>지역 맵 제작 중</i>' : ''}</div>`).join('')}`, 'map');
+      modal('월드맵 (M)', `<canvas id="bigMap" width="${W * 6}" height="${H * 6}"></canvas><h3>월드</h3>${WORLDS.map((w) => `<div class="row ${w.id <= c.worldUnlocked ? '' : 'dim'}">${w.id <= c.worldUnlocked ? '🔓' : '🔒'} 월드 ${w.id}: <b>${w.name}</b> (Lv ${w.levels}) · 보스: ${w.boss}${w.id > 1 ? ` · 조건: Lv${w.req.level}, ${w.req.gold}G` : ''}${w.id > 2 ? ' · <i>지역 맵 제작 중</i>' : ''}</div>`).join('')}`, 'map');
       const cv = $<HTMLCanvasElement>('#bigMap').getContext('2d')!; cv.imageSmoothingEnabled = false; if (miniBase) cv.drawImage(miniBase, 0, 0, W * 6, H * 6);
       cv.font = '11px Galmuri11, monospace'; cv.fillStyle = '#fff'; cv.strokeStyle = '#000'; cv.lineWidth = 3;
       for (const [n, x, y] of [['시작의 초원', 2, 36], ['스타터 마을', 22, 22], ['푸른 초원', 3, 12], ['깊은 숲', 46, 5], ['고블린 동굴', 46, 25], ['농장', 24, 4], ['항구', 27, 40], ['바다', 45, 40]] as [string, number, number][]) { cv.strokeText(n, x * 6, y * 6); cv.fillText(n, x * 6, y * 6); }
@@ -486,7 +486,7 @@ function openPanel(name: string, arg = '') {
       break;
     }
     case 'harbor': {
-      modal('항구 — 마르코', `${WORLDS.slice(1).map((w) => `<div class="row">월드 ${w.id} ${w.name} · Lv${w.req.level} · ${w.req.boss ? MONSTERS[w.req.boss].name + ' 처치 · ' : ''}${w.req.gold}G <span class="sp"></span>${w.id <= c.worldUnlocked ? '✅ 해금됨' : `<button class="btn sm" data-sail="${w.id}">출항</button>`}</div>`).join('')}<p class="hint">월드 2~5 지역 맵은 개발 중이며, 현재는 항로 해금까지 구현되어 있습니다.</p>`, 'harbor');
+      modal('항구 — 마르코', `${WORLDS.slice(1).map((w) => `<div class="row">월드 ${w.id} ${w.name} · Lv${w.req.level} · ${w.req.boss ? MONSTERS[w.req.boss].name + ' 처치 · ' : ''}${w.req.gold}G <span class="sp"></span>${w.id <= c.worldUnlocked ? (w.id === 2 ? `<button class="btn sm" data-sail="2">⛵ 항해</button>` : '✅ 해금됨 (맵 개발 중)') : `<button class="btn sm" data-sail="${w.id}">출항</button>`}</div>`).join('')}<div class="row">월드 1 시작의 대륙 <span class="sp"></span><button class="btn sm" data-sail="1">⛵ 귀환</button></div><p class="hint">월드 2 세레스 왕국까지 맵이 있습니다. 월드 3~5는 항로 해금만 되고, 지역 맵은 개발 중입니다.</p>`, 'harbor');
       bind('[data-sail]', (b) => act({ t: 'sail', world: Number(b.dataset.sail) }));
       break;
     }

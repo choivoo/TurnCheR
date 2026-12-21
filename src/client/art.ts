@@ -114,7 +114,33 @@ function drawWeaponHeld(c: Ctx, x: number, y: number, w: string | null, dir: str
 }
 
 /* ---------------- 몬스터 ---------------- */
+/** 월드 2 몬스터: 기존 실루엣 + 팔레트 변환 + 고유 디테일 */
+const MONSTER_VARIANT: Record<string, [string, string]> = {
+  crystal_slime: ['slime', 'hue-rotate(80deg) saturate(1.4) brightness(1.1)'],
+  wolf: ['wolf', ''],
+  bandit: ['goblin_elite', 'hue-rotate(200deg) saturate(0.9)'],
+  crystal_golem: ['golem', 'sepia(1) hue-rotate(160deg) saturate(2.6) brightness(1.15)'],
+  crystal_guardian: ['golem_boss', 'sepia(1) hue-rotate(175deg) saturate(3) brightness(1.2)'],
+};
 export function drawMonster(c: Ctx, ox: number, oy: number, type: string, frame: number, size: number) {
+  const v = MONSTER_VARIANT[type];
+  if (v && v[0] !== type && v[0] !== 'wolf') {
+    c.save(); if (v[1]) c.filter = v[1]; drawMonster(c, ox, oy, v[0], frame, size); c.restore();
+    const S = 32 * size, cx = ox + S / 2, by = oy + S - 4, b = frame % 2;
+    if (type.startsWith('crystal')) for (let i = 0; i < 3 + size * 2; i++) { const x = cx - S * 0.3 + ((i * 11) % Math.floor(S * 0.6)), y = by - S * 0.62 + ((i * 7) % Math.floor(S * 0.35)) - b; px(c, x, y, 2, 4 + (i % 3), i % 2 ? '#e8fbff' : '#9fe6ff'); px(c, x, y, 1, 1, '#ffffff'); }
+    if (type === 'crystal_guardian') { px(c, cx - 3, by - S + 6 - b, 6, 10, '#bff4ff'); px(c, cx - 1, by - S + 2 - b, 2, 4, '#ffffff'); }
+    if (type === 'bandit') { px(c, cx - 7, by - 24 + b, 14, 3, '#2a1a30'); }
+    return;
+  }
+  if (type === 'wolf') {
+    const S = 32 * size, cx = ox + S / 2, by = oy + S - 4, b = frame % 2, y = by - 18 + b;
+    c.fillStyle = 'rgba(0,0,0,0.25)'; c.beginPath(); c.ellipse(cx, by + 1, S * 0.32, S * 0.09, 0, 0, Math.PI * 2); c.fill();
+    for (const lx of [-9, -4, 3, 8]) px(c, cx + lx, y + 8, 3, 10 - (lx === -4 || lx === 8 ? b : 0), '#8a92a2');
+    px(c, cx - 12, y, 22, 10, '#c0c8d8'); px(c, cx - 12, y, 22, 3, '#e0e6f0'); px(c, cx - 17, y - 2 + b, 6, 3, '#c0c8d8');
+    px(c, cx + 7, y - 7, 11, 9, '#c8d0e0'); px(c, cx + 8, y - 10, 3, 4, '#a0a8b8'); px(c, cx + 14, y - 10, 3, 4, '#a0a8b8');
+    px(c, cx + 15, y - 1, 5, 3, '#9aa2b2'); px(c, cx + 19, y - 1, 1, 1, '#202020'); px(c, cx + 13, y - 5, 2, 2, '#40d0ff'); px(c, cx + 16, y + 2, 1, 2, '#ffffff');
+    return;
+  }
   const S = 32 * size; const cx = ox + S / 2; const by = oy + S - 4; const b = frame % 2;
   c.fillStyle = 'rgba(0,0,0,0.25)'; c.beginPath(); c.ellipse(cx, by + 1, S * 0.32, S * 0.09, 0, 0, Math.PI * 2); c.fill();
   const eyes = (x: number, y: number, gap: number, col = '#202020') => { px(c, x - gap, y, 3, 3, '#ffffff'); px(c, x + gap - 3, y, 3, 3, '#ffffff'); px(c, x - gap + 1, y + 1, 2, 2, col); px(c, x + gap - 2, y + 1, 2, 2, col); };

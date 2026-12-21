@@ -130,3 +130,29 @@ describe('경제 / 성장 / 직업', () => {
   });
 });
 void rngSeq;
+
+import { isWalkable, worldOf, W2_X, H as MAP_H, SERES_DOCK } from '../src/core/world.ts';
+import { MONSTERS } from '../src/core/data/monsters.ts';
+describe('월드 2 세레스 왕국', () => {
+  it('해협으로 분리되어 걸어서 건널 수 없다', () => {
+    for (let y = 0; y < MAP_H; y++) { expect(isWalkable(W2_X, y)).toBe(false); expect(isWalkable(W2_X + 1, y)).toBe(false); }
+    expect(worldOf(SERES_DOCK.x)).toBe(2);
+  });
+  it('조건 미달이면 출항 거부, 해금 후 세레스로 이동하고 귀환 가능', () => {
+    let s = start(room(2)); const a = s.turnOrder[0]; const p = s.players[a];
+    p.x = 31; p.y = 35; // 항구 관리인(32,35) 옆
+    expect(applyAction(s, a, { t: 'sail', world: 2 }, 1200).ok).toBe(false);
+    Object.assign(p.char, { level: 10, gold: 500, bossesDefeated: ['golem_boss'] });
+    const r = applyAction(s, a, { t: 'sail', world: 2 }, 1200); expect(r.ok, r.error).toBe(true); s = r.state;
+    expect(worldOf(s.players[a].x)).toBe(2); expect(s.players[a].char.gold).toBe(300); expect(s.players[a].char.worldUnlocked).toBe(2);
+    s.players[a].x = 70; s.players[a].y = 34; // 세레스 항만장(71,34) 옆
+    const back = applyAction(s, a, { t: 'sail', world: 1 }, 1300); expect(back.ok, back.error).toBe(true);
+    expect(worldOf(back.state.players[a].x)).toBe(1);
+  });
+  it('월드 3 해금에는 수정의 수호자 처치가 필요', () => {
+    expect(MONSTERS.crystal_guardian.boss).toBe(true);
+    let s = start(room(2)); const a = s.turnOrder[0]; const p = s.players[a];
+    Object.assign(p.char, { level: 25, gold: 5000, worldUnlocked: 2, bossesDefeated: ['golem_boss'] }); p.x = 70; p.y = 34;
+    expect(applyAction(s, a, { t: 'sail', world: 3 }, 1200).error).toMatch(/수정의 수호자/);
+  });
+});

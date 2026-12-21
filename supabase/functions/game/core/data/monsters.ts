@@ -1,4 +1,4 @@
-export type AIKind = 'slime' | 'zombie' | 'beast' | 'goblin' | 'elite' | 'golem' | 'boss_golem' | 'piranha';
+export type AIKind = 'slime' | 'zombie' | 'beast' | 'goblin' | 'elite' | 'golem' | 'boss_golem' | 'piranha' | 'boss_crystal';
 
 export interface MonsterDef {
   id: string;
@@ -29,4 +29,10 @@ export const MONSTERS: Record<string, MonsterDef> = {
   goblin_elite: { id: 'goblin_elite', name: '엘리트 고블린', hp: 28, atk: 6, def: 2, speed: 2, exp: 18, gold: 18, drops: [['goblin_ear', 0.8], ['iron_ore', 0.4]], ai: 'elite', size: 1, respawnRounds: 12, region: '고블린 동굴', color: '#3f7a2a' },
   golem: { id: 'golem', name: '골렘', hp: 40, atk: 8, def: 3, speed: 0, exp: 30, gold: 30, drops: [['iron_ore', 0.7], ['ruby', 0.1]], ai: 'golem', size: 1, respawnRounds: 14, region: '고블린 동굴', color: '#8a8070' },
   golem_boss: { id: 'golem_boss', name: '고대 골렘 (보스)', hp: 160, atk: 11, def: 4, speed: 0, exp: 160, gold: 150, drops: [['golem_core', 1], ['ruby', 0.6]], ai: 'boss_golem', size: 2, respawnRounds: 40, boss: true, region: '고블린 동굴 최심부', color: '#6a5a4a' },
+  // 월드 2 — 세레스 왕국 (Lv 11~20)
+  crystal_slime: { id: 'crystal_slime', name: '수정 슬라임', hp: 46, atk: 10, def: 4, speed: 1, exp: 34, gold: 22, drops: [['crystal_shard', 0.5], ['slime_jelly', 0.5]], ai: 'slime', size: 1, respawnRounds: 8, region: '수정 평원', color: '#7ad0f0' },
+  wolf: { id: 'wolf', name: '은빛 늑대', hp: 54, atk: 13, def: 3, speed: 3, exp: 40, gold: 24, drops: [['leather', 0.7], ['meat', 0.5]], ai: 'goblin', size: 1, respawnRounds: 9, region: '수정 평원', color: '#b0b8c8' },
+  bandit: { id: 'bandit', name: '수정 도적', hp: 70, atk: 15, def: 5, speed: 2, exp: 52, gold: 40, drops: [['crystal_shard', 0.6], ['iron_ore', 0.5]], ai: 'elite', size: 1, respawnRounds: 11, region: '수정 평원 / 수정 동굴', color: '#8050a0' },
+  crystal_golem: { id: 'crystal_golem', name: '수정 골렘', hp: 110, atk: 17, def: 8, speed: 0, exp: 75, gold: 55, drops: [['crystal_shard', 0.9], ['ruby', 0.2]], ai: 'golem', size: 1, respawnRounds: 14, region: '수정 동굴', color: '#60b0e0' },
+  crystal_guardian: { id: 'crystal_guardian', name: '수정의 수호자 (보스)', hp: 480, atk: 22, def: 9, speed: 0, exp: 520, gold: 400, drops: [['guardian_core', 1], ['crystal_shard', 1]], ai: 'boss_crystal', size: 2, respawnRounds: 40, boss: true, region: '수정 동굴 최심부', color: '#50a0f0' },
 };

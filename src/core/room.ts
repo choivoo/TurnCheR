@@ -3,7 +3,7 @@ import type { Action, ActionResult, Battle, CharacterData, Combatant, Dir, Monst
 import { ITEMS, SHOPS, RECIPES, CROPS } from './data/items.ts';
 import { MONSTERS } from './data/monsters.ts';
 import { JOBS, SKILLS } from './data/jobs.ts';
-import { NPCS, SPAWNS, START_POS, isWalkable, tileAt, T, W, isNearWater, isNearTile, WORLDS, regionAt } from './world.ts';
+import { NPCS, SPAWNS, START_POS, isWalkable, tileAt, T, W, isNearWater, isNearTile, WORLDS, regionAt, worldOf, SERES_DOCK, HOME_DOCK } from './world.ts';
 import { addItem, computeStats, gainExp, hasItems, rodMaxFails, currentJob, INVENTORY_SLOTS, inventorySlotsUsed } from './stats.ts';
 
 export const MIN_PLAYERS = 2;
@@ -344,12 +344,20 @@ function reduce(s: RoomState, p: PlayerInRoom, a: Action, now: number, rng: Rng)
     case 'sail': {
       const w = WORLDS.find((x) => x.id === a.world); if (!w) return err(s, '없는 월드');
       if (!nearNpc(p, (n) => n.role === 'harbor')) return err(s, '항구 관리인 옆에서 출항할 수 있습니다');
-      if (a.world <= c.worldUnlocked) return err(s, '이미 해금된 월드');
+      if (a.world <= c.worldUnlocked) {
+        // 해금된 항로: 실제 이동 (지역 맵이 있는 월드 1·2)
+        const dest = a.world === 2 ? SERES_DOCK : a.world === 1 ? HOME_DOCK : null;
+        if (!dest) return err(s, '해당 월드 지역 맵은 아직 개발 중입니다');
+        if (worldOf(p.x) === a.world) return err(s, '이미 그 월드에 있습니다');
+        const spot = freeNear(s, dest); p.x = spot.x; p.y = spot.y; p.dir = 'down';
+        log(s, `⛵ ${c.nickname} 님이 ${w.name}(으)로 항해했습니다.`); return { ok: true, state: s };
+      }
       if (a.world !== c.worldUnlocked + 1) return err(s, '이전 월드를 먼저 해금하세요');
       if (c.level < w.req.level) return err(s, `레벨 ${w.req.level} 필요`);
       if (w.req.boss && !c.bossesDefeated.includes(w.req.boss)) return err(s, `${MONSTERS[w.req.boss].name} 처치 필요`);
       if (c.gold < w.req.gold) return err(s, `${w.req.gold}G 필요`);
       c.gold -= w.req.gold; c.worldUnlocked = a.world; log(s, `⛵ ${c.nickname} 님이 ${w.name} 항로를 해금했습니다!`);
+      if (a.world === 2) { const spot = freeNear(s, SERES_DOCK); p.x = spot.x; p.y = spot.y; p.dir = 'down'; }
       return { ok: true, state: s };
     }
   }
@@ -521,6 +529,18 @@ function monsterTurn(s: RoomState, b: Battle, rng: Rng) {
     case 'goblin': if (r < 0.3) hitT(weakest, 1.5, '측면 강타'); else hitT(rand, 1, '곤봉 공격'); break;
     case 'elite': if (mon.defending || b.round % 3 === 0) hitT(weakest, 1.8, '강공격'); else if (r < 0.35) { mon.defending = true; b.log.push(`${def.name}이(가) 방패를 든다.`); } else hitT(rand, 1, '베기'); break;
     case 'golem': if (b.round % 3 === 0) { b.log.push(`${def.name}의 지면 진동!`); for (const t of targets) hitT(t, 1.1, '범위 공격'); } else hitT(first, 1.2, '돌주먹'); break;
+    case 'boss_crystal': {
+      // 수정의 수호자: 수정 장벽 / 예고 프리즘 광선 / 2페이즈 파편 폭풍
+      const phase2 = mon.hp < mon.maxHp * 0.5;
+      if (phase2 && !hasStatus(mon, 'atkup')) { addStatus(mon, { id: 'atkup', turns: 99, power: 50 }); b.log.push(`💎 ${def.name}의 수정이 갈라지며 빛난다! (2페이즈 — 공격력 상승)`); }
+      if (b.telegraph === 'beam') { b.telegraph = null; b.log.push(`🔷 ${def.name}의 프리즘 광선!`); for (const t of targets) hitT(t, 1.7, '프리즘 광선'); break; }
+      const pat = b.round % (phase2 ? 3 : 4);
+      if (pat === 1) { hitT(weakest, 1.2, '수정 창'); if (r < 0.3) { addStatus(weakest, { id: 'stun', turns: 1, power: 0 }); b.log.push(`${weakest.name} 결정화(기절)!`); } }
+      else if (pat === 2) { b.telegraph = 'beam'; b.log.push(`⚠ ${def.name}이(가) 빛을 모은다! 다음 턴 전원 광선 — 방어하세요!`); }
+      else if (pat === 0 && phase2) { for (const t of targets) hitT(t, 0.8, '수정 파편 폭풍'); }
+      else { mon.defending = true; addStatus(mon, { id: 'shield', turns: 2, power: 40 }); b.log.push(`${def.name}의 수정 장벽 (보호막 40)`); }
+      break;
+    }
     case 'boss_golem': {
       if (mon.hp < mon.maxHp * 0.3 && !hasStatus(mon, 'atkup')) { addStatus(mon, { id: 'atkup', turns: 99, power: 50 }); b.log.push(`💢 ${def.name} 광폭화! 공격력 상승`); }
       if (b.telegraph === 'slam') { b.telegraph = null; b.log.push(`💥 ${def.name}의 지면 강타!`); for (const t of targets) hitT(t, 1.6, '지면 강타'); break; }
@@ -578,7 +598,7 @@ function endBattle(s: RoomState, b: Battle, now: number, rng: Rng) {
     for (const cb of players) {
       const pl = s.players[cb.id]; if (!pl) continue;
       const st = computeStats(pl.char); pl.char.hp = Math.ceil(st.maxHp / 2);
-      const spot = respawnSpot(s); pl.x = spot.x; pl.y = spot.y;
+      const spot = respawnSpot(s, worldOf(pl.x)); pl.x = spot.x; pl.y = spot.y;
     }
     b.log.push('패배... 모두 마을 여관 앞에서 부활했습니다. (장비 손실 없음)');
   } else {
@@ -595,8 +615,12 @@ function endBattle(s: RoomState, b: Battle, now: number, rng: Rng) {
   advanceTurn(s, now);
 }
 
-function respawnSpot(s: RoomState) {
-  const base = { x: 34, y: 27 };
+function freeNear(s: RoomState, base: { x: number; y: number }) {
+  for (let r = 0; r < 6; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const x = base.x + dx, y = base.y + dy; if (isWalkable(x, y) && !occupied(s, x, y)) return { x, y }; }
+  return base;
+}
+function respawnSpot(s: RoomState, world = 1) {
+  const base = world === 2 ? { x: 77, y: 26 } : { x: 34, y: 27 };
   for (let r = 0; r < 5; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const x = base.x + dx, y = base.y + dy; if (isWalkable(x, y) && !occupied(s, x, y)) return { x, y }; }
   return base;
 }

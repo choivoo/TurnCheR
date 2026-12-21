@@ -146,6 +146,8 @@ misc('copper_ore', '구리광석', 'material', 8);
 misc('ruby', '루비', 'material', 40, 'rare');
 misc('amethyst', '자수정', 'material', 50, 'rare');
 misc('golem_core', '골렘의 심장', 'material', 80, 'epic');
+misc('crystal_shard', '수정 조각', 'material', 18, 'uncommon');
+misc('guardian_core', '수호자의 수정핵', 'material', 200, 'epic');
 misc('wood', '목재', 'material', 4);
 misc('berry', '베리', 'material', 3, 'common', { kind: 'food', heal: 3, desc: '베리. HP 3 회복' });
 misc('mushroom', '버섯', 'material', 4);

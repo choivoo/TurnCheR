@@ -1120,6 +1120,56 @@
   "path": "/game-assets/bosses/golem_boss.png"
  },
  {
+  "name": "crystal_slime",
+  "use": "수정 슬라임",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/crystal_slime.png"
+ },
+ {
+  "name": "wolf",
+  "use": "은빛 늑대",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/wolf.png"
+ },
+ {
+  "name": "bandit",
+  "use": "수정 도적",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/bandit.png"
+ },
+ {
+  "name": "crystal_golem",
+  "use": "수정 골렘",
+  "size": "64x32",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/monsters/crystal_golem.png"
+ },
+ {
+  "name": "crystal_guardian",
+  "use": "수정의 수호자 (보스)",
+  "size": "128x64",
+  "frames": 2,
+  "fps": 2,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/bosses/crystal_guardian.png"
+ },
+ {
   "name": "wood_stick",
   "use": "나무 막대기",
   "size": "16x16",
@@ -1738,6 +1788,26 @@
   "tool": "src/client/art.ts (procedural, custom)",
   "license": "Original — project owned",
   "path": "/game-assets/icons/golem_core.png"
+ },
+ {
+  "name": "crystal_shard",
+  "use": "수정 조각",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/crystal_shard.png"
+ },
+ {
+  "name": "guardian_core",
+  "use": "수호자의 수정핵",
+  "size": "16x16",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/icons/guardian_core.png"
  },
  {
   "name": "wood",
@@ -2528,6 +2598,56 @@
   "tool": "src/client/art.ts (procedural, custom)",
   "license": "Original — project owned",
   "path": "/game-assets/ui/portrait_fisher.png"
+ },
+ {
+  "name": "portrait_seres_harbor",
+  "use": "세레스 항만장 이솔데 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_seres_harbor.png"
+ },
+ {
+  "name": "portrait_seres_inn",
+  "use": "세레스 여관 주인 베로나 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_seres_inn.png"
+ },
+ {
+  "name": "portrait_seres_shop",
+  "use": "왕실 상인 아드리안 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_seres_shop.png"
+ },
+ {
+  "name": "portrait_seres_smith",
+  "use": "왕실 대장장이 오스윈 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_seres_smith.png"
+ },
+ {
+  "name": "portrait_seres_knight",
+  "use": "왕국 기사 세실리아 초상화",
+  "size": "48x48",
+  "frames": 1,
+  "fps": 0,
+  "tool": "src/client/art.ts (procedural, custom)",
+  "license": "Original — project owned",
+  "path": "/game-assets/ui/portrait_seres_knight.png"
  },
  {
   "name": "portrait_hidden_novice",
